@@ -11,5 +11,6 @@
     "mongodb": "^6.12.0",
     "mongoose": "^8.9.3"
   },
-  "message": "Server is running on http://localhost:5000"
+  "message": "Server is running on http://localhost:5000",
+  "type": "module"
 }

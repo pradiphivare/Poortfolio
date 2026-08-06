@@ -1,5 +1,6 @@
 import React from 'react';
 import { Code2, Server, Cloud, Shield } from 'lucide-react';
+import profile from '../assets/pradip.jpg';
 
 export default function About() {
   return (
@@ -16,9 +17,9 @@ export default function About() {
           <div>
             <div className="relative mb-12">
               <img
-                src="https://images.unsplash.com/photo-1571171637578-41bc2dd41cd2?w=800"
+                src={profile}
                 alt="Professional headshot"
-                className="rounded-lg shadow-2xl transform hover:scale-105 transition-transform duration-300"
+                className="rounded-lg shadow-2xl transform hover:scale-105 transition-transform duration-300 w-full max-w-xs mx-auto md:mx-0"
               />
               <div className="absolute -top-8 -left-8 w-24 h-24 bg-teal-200 rounded-full animate-pulse"></div>
               <div className="absolute -bottom-8 -right-8 w-40 h-40 bg-blue-100 rounded-full"></div>

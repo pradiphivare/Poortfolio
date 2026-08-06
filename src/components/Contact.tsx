@@ -19,7 +19,7 @@ export default function Contact() {
     setStatus('Sending...');
 
     try {
-      const response = await fetch('https://pradip-hivare.vercel.app/api/contact', {
+      const response = await fetch('/api/contact', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
