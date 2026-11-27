@@ -1,8 +1,8 @@
 import React from 'react';
-import Hero from './components/Hero';
-import About from './components/About';
-import Experience from './components/Experience';
-import Contact from './components/Contact';
+import Hero from './pages/Hero';
+import About from './pages/About';
+import Experience from './pages/Experience';
+import Contact from './pages/Contact';
 
 function App() {
   return (
